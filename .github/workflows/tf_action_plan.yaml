@@ -40,7 +40,7 @@ jobs:
           aqua_version: v2.66.1
 
       # 変更のあった作業ディレクトリを取得
-      - uses: suzuki-shunsuke/tfaction/list-targets@7e6ae7e4e2aa17f869f970f7fec8aa4b9de19138 # v2.3.5
+      - uses: suzuki-shunsuke/tfaction/list-targets@81c3735929f035f43afc9b8006183e9f5187aaad # v2.4.0
         id: list-targets
 
 
