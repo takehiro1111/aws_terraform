@@ -1,4 +1,4 @@
-FROM --platform=linux/x86_64 locustio/locust@sha256:9dd87640cce4fb863828f2a0c743edc8165ad5e13a1690f7ba2a71fc4c9e1081
+FROM --platform=linux/x86_64 locustio/locust@sha256:5ea4d8105c344ca6064ab34cd604d3d85ebfbba8b928e3a403a768576203fd08
 
 # 作業ディレクトリを設定
 WORKDIR /src
